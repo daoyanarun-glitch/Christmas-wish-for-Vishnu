@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#070b20">
+<meta name="description" content="A little Christmas wish, sent across the miles.">
+<meta property="og:title" content="A Christmas Wish Across the Distance">
+<meta property="og:description" content="A little Christmas magic, just for Vishnu.">
+<meta property="og:type" content="website">
+<title>A Christmas Wish Across the Distance ✦</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='85'%3E✦%3C/text%3E%3C/svg%3E">
+<style>
+:root{--night:#070b20;--deep:#0b1230;--blue:#9eb7ff;--ice:#e8edff;--muted:#b7c1df;--gold:#e8d5a1;--serif:Georgia,'Times New Roman',serif;--sans:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;background:var(--night)}
+body{margin:0;background:var(--night);color:var(--ice);font-family:var(--sans);overflow-x:hidden}
+a{color:inherit}
+#stars,#snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+#stars{z-index:0;opacity:.75}#snow{z-index:8}
+main{position:relative;z-index:1}
+.scene{min-height:100svh;position:relative;display:grid;place-items:center;padding:84px 22px;overflow:hidden}
+.inner{width:min(100%,760px);margin:auto;text-align:center;position:relative;z-index:2}
+.eyebrow{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:#b9c8f5}
+h1,h2,.serif{font-family:var(--serif);font-weight:400}
+h1{font-size:clamp(46px,11vw,88px);line-height:.98;letter-spacing:-.045em;margin:22px auto 18px;max-width:760px}
+h2{font-size:clamp(36px,8vw,64px);line-height:1.02;letter-spacing:-.035em;margin:18px 0}
+p{font-size:15px;line-height:1.8;color:var(--muted);max-width:540px;margin:0 auto}
+.gold{color:var(--gold)}
+.rule{width:46px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:28px auto}
+.cta{appearance:none;border:1px solid #aab9ee77;background:#ffffff0a;color:#f1f3ff;border-radius:999px;padding:14px 22px;font:500 11px var(--sans);letter-spacing:.14em;text-transform:uppercase;cursor:pointer;transition:.3s ease;backdrop-filter:blur(10px);margin-top:30px}
+.cta:hover{background:#a8baff22;border-color:#d7e1ff;transform:translateY(-2px)}
+.scroll-note{position:absolute;bottom:26px;left:0;right:0;font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:#8d9bc5;text-align:center}
+.scroll-note span{display:block;margin:12px auto 0;width:1px;height:34px;background:linear-gradient(var(--blue),transparent);animation:drop 1.8s ease-in-out infinite}
+@keyframes drop{0%,100%{transform:scaleY(.55);transform-origin:top;opacity:.45}50%{transform:scaleY(1);opacity:1}}
+.hero{background:radial-gradient(ellipse at 50% 35%,#25345f66,transparent 48%),linear-gradient(180deg,#070b20 0%,#0b1430 70%,#080d23 100%)}
+.moon{position:absolute;width:min(62vw,390px);aspect-ratio:1;border-radius:50%;top:12%;left:50%;transform:translateX(-50%);background:radial-gradient(circle at 38% 35%,#fff 0%,#d8e3ff 22%,#91a9ed 47%,#43568f 70%,#1d2851 100%);opacity:.12;filter:blur(1px);box-shadow:0 0 90px #8ca8ff44}
+.hero:after{content:"";position:absolute;inset:auto -20% -30% -20%;height:50%;background:radial-gradient(ellipse,#243b70aa,transparent 70%);filter:blur(20px)}
+.hero .inner{padding-bottom:35px}
+.hero h1 em{font-style:italic;color:#c7d5ff}
+.hero p{max-width:390px}
+.starburst{font-size:28px;color:var(--gold);text-shadow:0 0 28px #f5e2ac88;animation:twinkle 3s ease-in-out infinite}
+@keyframes twinkle{50%{opacity:.45;transform:scale(.88)}}
+.santa-scene{background:radial-gradient(ellipse at 50% 45%,#26335f66,transparent 55%),#090e25}
+.santa-frame{width:min(76vw,330px);aspect-ratio:1;border-radius:50%;padding:8px;margin:30px auto 26px;background:linear-gradient(145deg,#e7d5a7,#718bd1,#e7d5a7);box-shadow:0 0 65px #839dff30;position:relative}
+.santa-frame:before{content:"";position:absolute;inset:-13px;border:1px solid #b7c6ff44;border-radius:50%;animation:orbit 22s linear infinite}
+@keyframes orbit{to{transform:rotate(360deg)}}
+.santa-frame img{width:100%;height:100%;object-fit:cover;object-position:center 43%;border-radius:50%;display:block}
+.santa-scene .caption{font-family:var(--serif);font-size:clamp(24px,6vw,36px);color:#f2e7ce;margin-bottom:12px}
+.orchid-scene{background:radial-gradient(ellipse at 50% 45%,#263b7055,transparent 55%),linear-gradient(180deg,#0b1230,#101b3c)}
+.orchid-art{width:min(76vw,370px);height:auto;display:block;margin:0 auto 8px;filter:drop-shadow(0 15px 35px #849eff33)}
+.flower{transform-box:fill-box;transform-origin:center;animation:bloom 5s ease-in-out infinite alternate}
+.flower-b{animation-delay:-1.4s}.flower-c{animation-delay:-2.6s}
+@keyframes bloom{from{transform:scale(.96) rotate(-2deg)}to{transform:scale(1.035) rotate(2deg)}}
+.orchid-note{font-family:var(--serif);font-style:italic;font-size:21px;color:#d9e2ff;margin-top:8px}
+.nebula-scene{background:linear-gradient(180deg,#090e25,#050817)}
+.nebula-wrap{width:min(86vw,470px);aspect-ratio:1;border-radius:50%;overflow:hidden;margin:30px auto 28px;box-shadow:0 0 90px #d34d8d2b,0 0 0 1px #c5d4ff55;position:relative}
+.nebula-wrap:after{content:"";position:absolute;inset:0;background:radial-gradient(circle,transparent 45%,#070b20aa 100%)}
+.nebula-wrap img{width:100%;height:100%;object-fit:cover;animation:nebula 34s linear infinite alternate}
+@keyframes nebula{to{transform:scale(1.2) rotate(8deg)}}
+.quote{font-family:var(--serif);font-size:clamp(25px,6vw,40px);line-height:1.25;color:#f0e7db;max-width:650px;margin:22px auto}
+.final-scene{background:radial-gradient(ellipse at 50% 25%,#293d6c77,transparent 50%),#070b20;min-height:95svh}
+.letter{max-width:570px;margin:30px auto 0;padding:34px 26px;border:1px solid #c5d1ff44;background:#ffffff08;backdrop-filter:blur(10px);border-radius:4px 4px 24px 24px;box-shadow:0 20px 80px #0005;position:relative}
+.letter:before{content:"";position:absolute;top:0;left:24px;right:24px;height:1px;background:linear-gradient(90deg,transparent,#e8d5a1aa,transparent)}
+.letter p{font-family:var(--serif);font-size:18px;line-height:1.8;color:#e5e8f6}
+.signature{font-family:var(--serif);font-style:italic;color:var(--gold);font-size:25px;margin-top:25px}
+.hug{font-size:34px;border:0;background:none;cursor:pointer;margin-top:20px;filter:drop-shadow(0 0 14px #ff9cce55);transition:transform .25s}
+.hug:active{transform:scale(1.25)}
+.hug-msg{font-size:12px;min-height:24px;color:#c9d5ff;margin-top:12px}
+.footer{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:#7280aa;margin-top:40px}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity 1s ease,transform 1s cubic-bezier(.2,.7,.2,1)}
+.reveal.visible{opacity:1;transform:none}
+.delay{transition-delay:.18s}
+@media(min-width:760px){.scene{padding:100px 40px}.santa-frame{width:340px}.orchid-art{width:380px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<canvas id="stars" aria-hidden="true"></canvas><canvas id="snow" aria-hidden="true"></canvas>
+<main>
+<section class="scene hero" id="home">
+  <div class="moon"></div>
+  <div class="inner reveal visible">
+    <div class="starburst">✦</div>
+    <div class="eyebrow">A small Christmas wonder</div>
+    <h1>A wish<br><em>across the distance.</em></h1>
+    <div class="rule"></div>
+    <p>Some gifts travel in boxes. This one had to travel through the stars.</p>
+    <button class="cta" onclick="document.querySelector('#visitor').scrollIntoView({behavior:'smooth'})">Follow the starlight&nbsp; ↓</button>
+  </div>
+  <div class="scroll-note">A little journey for you<span></span></div>
+</section>
+
+<section class="scene santa-scene" id="visitor">
+  <div class="inner reveal">
+    <div class="eyebrow">Special delivery · North Pole</div>
+    <div class="santa-frame"><img src="assets/santa-portrait.webp" alt="Your very own Santa, smiling in a red Christmas suit"></div>
+    <div class="caption">Well... look who made it. ✨</div>
+    <p>Santa couldn't bring us together this Christmas, so he found another way to show up.</p>
+    <div class="rule"></div>
+    <p class="gold">Your very own Santa, reporting for Christmas duty.</p>
+  </div>
+  <div class="scroll-note">There is something else<span></span></div>
+</section>
+
+<section class="scene orchid-scene" id="flowers">
+  <div class="inner reveal">
+    <div class="eyebrow">A little something in blue</div>
+    <h2>For your<br><em>favourite flowers.</em></h2>
+    <img class="orchid-art" src="assets/blue-orchids.svg" alt="An illustrated bouquet of blue orchids">
+    <p class="orchid-note">A bouquet that doesn't need a vase.</p>
+    <p style="margin-top:18px">I remembered the blue orchids. So here's a little bunch that can stay with you, wherever you are.</p>
+  </div>
+</section>
+
+<section class="scene nebula-scene" id="rose">
+  <div class="inner reveal">
+    <div class="eyebrow">A rose, somewhere among the stars</div>
+    <div class="nebula-wrap"><img src="assets/rosette-nebula.webp" alt="The Rosette Nebula glowing in deep space"></div>
+    <div class="quote">“I couldn't send you a rose that would last forever, so I found you one among the stars.”</div>
+    <p>Meet the Rosette Nebula — a rose on a scale that makes distance feel a little smaller.</p>
+  </div>
+</section>
+
+<section class="scene final-scene" id="wish">
+  <div class="inner reveal">
+    <div class="starburst">✧</div>
+    <div class="eyebrow">A Christmas wish, just for you</div>
+    <h2>Merry Christmas,<br><em>Vishnu.</em></h2>
+    <div class="letter">
+      <p>A little Christmas magic, sent across the miles, just for you.</p>
+      <p style="margin-top:16px">I hope this season brings you quiet joy, good surprises, and all the little things that make you smile.</p>
+      <p style="margin-top:16px">Until I can give you a real one, here's a hug travelling through the screen.</p>
+      <div class="signature">From your very own Santa ♡</div>
+      <button class="hug" id="hug" aria-label="Send a virtual hug">🫂</button>
+      <div class="hug-msg" id="hugMsg" aria-live="polite">Tap for your Christmas hug.</div>
+    </div>
+    <div class="footer">Made with a little stardust · Christmas 2026</div>
+  </div>
+</section>
+</main>
+<script>
+(() => {
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const revealEls = document.querySelectorAll('.reveal:not(.visible)');
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(entries => entries.forEach(entry => {
+      if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); }
+    }), {threshold: .16});
+    revealEls.forEach(el => observer.observe(el));
+  } else revealEls.forEach(el => el.classList.add('visible'));
+
+  const hug = document.getElementById('hug');
+  hug.addEventListener('click', () => {
+    document.getElementById('hugMsg').textContent = 'Hug delivered. Hold it for as long as you need. ♡';
+    hug.textContent = '💙';
+    hug.animate([{transform:'scale(1)'},{transform:'scale(1.35)'},{transform:'scale(1)'}],{duration:650,easing:'ease-out'});
+  });
+
+  if (reduce) return;
+  function particles(canvasId, count, color, speed, sizeMin, sizeMax) {
+    const canvas = document.getElementById(canvasId), ctx = canvas.getContext('2d');
+    let w=0,h=0,items=[];
+    function resize(){
+      const dpr=Math.min(window.devicePixelRatio||1,2);
+      w=window.innerWidth;h=window.innerHeight;
+      canvas.width=w*dpr;canvas.height=h*dpr;canvas.style.width=w+'px';canvas.style.height=h+'px';
+      ctx.setTransform(dpr,0,0,dpr,0,0);
+      items=Array.from({length:count},()=>({x:Math.random()*w,y:Math.random()*h,r:sizeMin+Math.random()*(sizeMax-sizeMin),v:.25+Math.random()*speed,a:.25+Math.random()*.65,drift:(Math.random()-.5)*.35}));
+    }
+    function draw(){
+      ctx.clearRect(0,0,w,h);
+      for(const p of items){
+        p.y+=p.v;p.x+=p.drift;
+        if(p.y>h+5){p.y=-5;p.x=Math.random()*w}
+        if(p.x>w+5)p.x=-5;if(p.x<-5)p.x=w+5;
+        ctx.globalAlpha=p.a;ctx.fillStyle=color;ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fill();
+      }
+      ctx.globalAlpha=1;requestAnimationFrame(draw);
+    }
+    resize();window.addEventListener('resize',resize,{passive:true});draw();
+  }
+  particles('stars',75,'#dce6ff',.16,.35,1.2);
+  particles('snow',46,'#ffffff',.9,.8,2.2);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 760" fill="none">
+<defs>
+  <linearGradient id="petal" x1="160" y1="100" x2="510" y2="540" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#DCE7FF"/><stop offset=".42" stop-color="#8EA9F7"/><stop offset="1" stop-color="#536DCE"/>
+  </linearGradient>
+  <linearGradient id="inner" x1="270" y1="260" x2="440" y2="510" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#F9E9FF"/><stop offset="1" stop-color="#9AA8F7"/>
+  </linearGradient>
+  <linearGradient id="stem" x1="330" y1="440" x2="370" y2="740" gradientUnits="userSpaceOnUse">
+    <stop stop-color="#A7C7B7"/><stop offset="1" stop-color="#557D78"/>
+  </linearGradient>
+  <filter id="glow" x="0" y="0" width="700" height="760" filterUnits="userSpaceOnUse">
+    <feGaussianBlur stdDeviation="18"/>
+  </filter>
+</defs>
+<path d="M347 430C360 530 330 628 358 744" stroke="url(#stem)" stroke-width="8" stroke-linecap="round"/>
+<path d="M353 590C276 540 219 559 185 625C259 640 314 631 353 590Z" fill="#416F69" opacity=".82"/>
+<path d="M355 674C431 606 495 615 535 675C467 701 405 699 355 674Z" fill="#527D72" opacity=".8"/>
+<g class="flower flower-a" transform="translate(0 0)">
+  <ellipse cx="350" cy="255" rx="76" ry="145" transform="rotate(-3 350 255)" fill="url(#petal)"/>
+  <ellipse cx="224" cy="325" rx="82" ry="139" transform="rotate(-55 224 325)" fill="url(#petal)"/>
+  <ellipse cx="474" cy="325" rx="82" ry="139" transform="rotate(55 474 325)" fill="url(#petal)"/>
+  <ellipse cx="267" cy="454" rx="77" ry="122" transform="rotate(-118 267 454)" fill="url(#petal)"/>
+  <ellipse cx="432" cy="454" rx="77" ry="122" transform="rotate(118 432 454)" fill="url(#petal)"/>
+  <path d="M350 318C307 333 289 378 314 416C332 445 372 450 392 419C414 385 392 341 350 318Z" fill="url(#inner)"/>
+  <path d="M350 360C321 377 324 415 350 427C378 414 380 380 350 360Z" fill="#F4C7E5"/>
+  <circle cx="350" cy="393" r="11" fill="#F8E6B4"/>
+  <circle cx="350" cy="393" r="4" fill="#B48CC5"/>
+</g>
+<g class="flower flower-b" transform="translate(-120 210) scale(.48)">
+  <ellipse cx="350" cy="255" rx="76" ry="145" fill="url(#petal)"/>
+  <ellipse cx="224" cy="325" rx="82" ry="139" transform="rotate(-55 224 325)" fill="url(#petal)"/>
+  <ellipse cx="474" cy="325" rx="82" ry="139" transform="rotate(55 474 325)" fill="url(#petal)"/>
+  <ellipse cx="267" cy="454" rx="77" ry="122" transform="rotate(-118 267 454)" fill="url(#petal)"/>
+  <ellipse cx="432" cy="454" rx="77" ry="122" transform="rotate(118 432 454)" fill="url(#petal)"/>
+  <path d="M350 318C307 333 289 378 314 416C332 445 372 450 392 419C414 385 392 341 350 318Z" fill="url(#inner)"/>
+  <circle cx="350" cy="393" r="10" fill="#F8E6B4"/>
+</g>
+<g class="flower flower-c" transform="translate(130 300) scale(.36)">
+  <ellipse cx="350" cy="255" rx="76" ry="145" fill="url(#petal)"/>
+  <ellipse cx="224" cy="325" rx="82" ry="139" transform="rotate(-55 224 325)" fill="url(#petal)"/>
+  <ellipse cx="474" cy="325" rx="82" ry="139" transform="rotate(55 474 325)" fill="url(#petal)"/>
+  <ellipse cx="267" cy="454" rx="77" ry="122" transform="rotate(-118 267 454)" fill="url(#petal)"/>
+  <ellipse cx="432" cy="454" rx="77" ry="122" transform="rotate(118 432 454)" fill="url(#petal)"/>
+  <path d="M350 318C307 333 289 378 314 416C332 445 372 450 392 419C414 385 392 341 350 318Z" fill="url(#inner)"/>
+  <circle cx="350" cy="393" r="10" fill="#F8E6B4"/>
+</g>
+</svg>
